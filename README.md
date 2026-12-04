@@ -6,6 +6,18 @@ Projeto desenvolvido como Trabalho de Conclusão de Curso do curso de Tecnologia
 
 > O sistema foi projetado para uso em **computador**. A versão para celular está prevista em trabalhos futuros.
 
+## Telas
+
+![Painel com o saldo de todas as licitações](docs/telas/painel.jpg)
+
+| Cadastro com leitura do edital por IA | Controle de saldo do item |
+|---|---|
+| ![Cadastro da licitação](docs/telas/cadastro-com-ia.jpg) | ![Registro de serviço bloqueando quantidade acima do saldo](docs/telas/controle-de-saldo.jpg) |
+| **Relatórios com filtros e exportação em CSV** | **Tema escuro** |
+| ![Relatórios](docs/telas/relatorios.jpg) | ![Painel no tema escuro](docs/telas/tema-escuro.jpg) |
+
+*Telas com dados fictícios de demonstração.*
+
 ## Funcionalidades
 
 - Cadastro e login com senha protegida por hash (bcrypt) e token JWT
